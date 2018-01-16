@@ -5,9 +5,9 @@ Token・IDの取得方法
 各種IDを得るには「開発者モード」にしておく必要があります。
 
 1. Discordの左下にある歯車マークから「ユーザー設定」を開きます。  
-<img src="images/UserSetting.jpg" alt="UserSetting">
+    <img src="images/UserSetting.jpg" alt="UserSetting">
 1. 「テーマ」を選択し、最下部に表示されている「開発者モード」にチェックを入れます。  
-<img src="images/DeveloperMode.jpg" alt="DeveloperMode">
+    <img src="images/DeveloperMode.jpg" alt="DeveloperMode">
 1. 「完了」を押すことで開発者モードが有効化されます。
 1. もし有効化されてない場合は`Ctrl + Rキー`で画面更新をしてください。
 
