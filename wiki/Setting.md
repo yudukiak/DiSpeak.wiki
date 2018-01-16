@@ -2,6 +2,10 @@
 =====
 
 「設定を編集」をクリックすることで編集画面が表示されます。
+<img src="images/Edit.jpg" alt="Edit">
+
+設定が終わりましたら「設定を保存」をクリックし、「画面を更新」をクリックします。
+<img src="images/Save.jpg" alt="Save">
 
 ## Discord
 ### 基本設定
