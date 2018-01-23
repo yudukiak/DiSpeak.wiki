@@ -1,6 +1,6 @@
-1. GitHubのトップ（以下の画面）を開いていた場合は「**release**」をクリックすることでダウンロードページを開くことができます。もしくは[ここをクリック](https://github.com/micelle/dc_DiSpeak/releases)することでダウンロードページを開くことができます。  
+1. GitHubのトップ（以下の画面）を開いていた場合は「**release**」をクリックすることでダウンロードページを開くことができます。もしくは[こちら](https://github.com/micelle/dc_DiSpeak/releases)からダウンロードページを開くことができます。  
     <img src="images/Releases.jpg" alt="Releases">
-1. ダウンロードページを開いたら**DiSpeak-win32-ia32.zip（32bit版）**もしくは**DiSpeak-win32-x64.zip（64bit版）**をクリックし、ダウンロードを行います。（32bit、64bitについては各自調べてください。）  
+1. ダウンロードページを開いたら **DiSpeak-win32-ia32.zip（32bit版）** もしくは **DiSpeak-win32-x64.zip（64bit版）** をクリックし、ダウンロードを行います。  
     <img src="images/Download.jpg" alt="Download">
 1. ダウンロード後、適当なフォルダーへ解凍します。  
     <img src="images/Unzip.jpg" alt="Unzip">
