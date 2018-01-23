@@ -1,6 +1,7 @@
 Welcome to the でぃすぴーく wiki!
 =====
-でぃすぴーく(DiSpeak)の使い方を記載しております。
+でぃすぴーく(DiSpeak)の使い方を記載しております。  
+<img src="images/Main.jpg" alt="Main">
 
 もし分からない箇所がありましたら[@micelle9](https://twitter.com/micelle9/)までご連絡ください。
 

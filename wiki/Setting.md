@@ -1,3 +1,4 @@
+## はじめに
 「設定を編集」をクリックすることで編集画面が表示されます。  
 <img src="images/Edit.jpg" alt="Edit">
 
