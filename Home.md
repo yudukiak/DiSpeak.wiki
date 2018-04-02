@@ -12,6 +12,7 @@ Welcome to the でぃすぴーく wiki!
 * [設定について](Setting)
 * [使い方について](Used)
 * [Token・IDの取得方法について](GetTokenAndId)
+* [ブラックリスト・ホワイトリストについて](BlackWhite)
 
 ## English
 Not support.
