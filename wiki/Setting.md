@@ -1,5 +1,6 @@
 ## はじめに
 <img src="images/Setting.jpg" alt="Setting">
+
 * 「設定」から各種設定を行うことが出来ます。
 * スイッチをOnにすることで該当機能を使用できる状態になります。
 * 設定内容は自動で保存されます。
@@ -7,6 +8,7 @@
 
 ## DiSpeak
 <img src="images/SettingDiSpeak.jpg" alt="SettingDiSpeak">
+
 * ウィンドウの「閉じる（×）」の設定  
   Onにすることで×をクリックした際、アプリを終了させることができます。
   Offにした場合は×をクリックしても終了せず、タスクトレイに格納されます。アプリを終了させる場合はタスクトレイのDiSpeakを右クリックし、「終了する」を選択してください。
@@ -22,6 +24,7 @@
 
 ## Discord
 <img src="images/SettingDiscord.jpg" alt="SettingDiscord">
+
 * トークン  
   DiscordのTokenを記入します。Tokenの確認方法は[Token・IDの取得方法について](GetTokenAndId)をご確認ください。
 * ログインする  
@@ -32,6 +35,7 @@
 
 ## DM
 <img src="images/SettingDm.jpg" alt="SettingDm">
+
 * テンプレート - ログ  
   ログに表示されるテンプレートを設定できます。HTMLを使用することが可能です。  
   詳細については[テンプレートについて](Template)をご確認ください。
@@ -43,6 +47,7 @@
 
 ## グループDM
 <img src="images/SettingGroupDm.jpg" alt="SettingGroupDm">
+
 * テンプレート - ログ  
   ログに表示されるテンプレートを設定できます。HTMLを使用することが可能です。  
   詳細については[テンプレートについて](Template)をご確認ください。
@@ -54,6 +59,7 @@
 
 ## サーバー
 <img src="images/SettingServer.jpg" alt="SettingServer">
+
 * テンプレート - ログ  
   ログに表示されるテンプレートを設定できます。HTMLを使用することが可能です。  
   詳細については[テンプレートについて](Template)をご確認ください。
@@ -73,12 +79,14 @@
 
 ## 絵文字
 <img src="images/SettingEmojis.jpg" alt="SettingEmojis">
+
 * 絵文字を棒読みちゃんに読ませることが出来ます。
 * サーバー名をクリックすることで絵文字一覧が表示されます。
 * 空欄にすることで絵文字自体を読ませない、といった事も可能です。
 
 ## 棒読みちゃん
 <img src="images/SettingBouyomi.jpg" alt="SettingBouyomi">
+
 * ディレクトリ  
   棒読みちゃんの実行ファイルを設定できます。  
   ここを設定しておくと、読み上げ開始と同時に棒読みちゃんを自動的に起動させることができます。
@@ -89,5 +97,6 @@
 
 ## ブラックリスト
 <img src="images/SettingBlackList.jpg" alt="SettingBlackList">
+
 * 特定のユーザーをブラックリストに追加することで **全てのチャット** と **サーバーのボイスチャンネルの通知** を読ませない・ログを表示させないことができます。該当するIDが見つからない場合でも登録自体は可能です。
 * ユーザーIDの確認方法は[Token・IDの取得方法について](GetTokenAndId)をご確認ください。
