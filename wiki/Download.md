@@ -1,3 +1,10 @@
+## はじめに
+IEにてインストーラーをダウンロードすると警告が表示される場合があります。
+また、インストーラー実行時にも警告が出ることがあります。
+
+その際は[Defender SmartScreenについて](Defender)のに従って操作してください。
+
+## インストーラーをダウンロードする
 1. GitHubのトップ（以下の画面）を開いていた場合は「 **release** 」をクリックすることでダウンロードページを開くことができます。  
   もしくは[こちら](https://github.com/micelle/dc_DiSpeak/releases)からダウンロードページを開くことができます。  
     <img src="images/Releases.jpg" alt="Releases" style="width:300px;height:auto;">

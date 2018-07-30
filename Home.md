@@ -14,6 +14,7 @@ DiSpeak（でぃすぴーく）の使い方を記載しております。
 * [使い方について](Used)
 * [Token・IDの取得方法について](GetTokenAndId)
 * [テンプレートについて](Template)
+* [Defender SmartScreenについて](Defender)
 
 ## English
 Not support.
