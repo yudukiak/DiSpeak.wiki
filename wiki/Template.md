@@ -19,8 +19,8 @@
 
 ## キーの詳細
 * $username$・$nickname$  
-  $username$はDiscordの「ユーザー名」が、$nickname$はサーバーで設定された「ニックネーム」が挿入されます。
+  $username$はDiscordの「ユーザー名」が、$nickname$はサーバーで設定された「ニックネーム」が挿入されます。  
     <img src="images/UsernameNickname.jpg" alt="UsernameNickname" width="300">
 * $memo$  
-  各ユーザーへ設定できる「メモ」が挿入されます。
+  各ユーザーへ設定できる「メモ」が挿入されます。  
     <img src="images/TmpMemo.jpg" alt="TmpMemo" width="300">
