@@ -7,14 +7,14 @@
 ## インストーラーをダウンロードする
 1. GitHubのトップ（以下の画面）を開いていた場合は「 **release** 」をクリックすることでダウンロードページを開くことができます。  
   もしくは[こちら](https://github.com/micelle/dc_DiSpeak/releases)からダウンロードページを開くことができます。  
-    <img src="images/Releases.jpg" alt="Releases" width="300">
+    <a href="images/Releases.jpg"><img src="images/Releases.jpg" alt="Releases" width="300"></a>
 1. ダウンロードページを開いたら「 **DiSpeakSetup-xxx.exe** 」をクリックし、インストーラーをダウンロードを行います（xxxにはバージョンが記載されます）。  
-    <img src="images/Download.jpg" alt="Download" width="300">
+    <a href="images/Download.jpg"><img src="images/Download.jpg" alt="Download" width="300"></a>
 1. ダウンロード後、インストーラーを実行することでDiSpeakのインストールが開始されます。  
-    <img src="images/Install.jpg" alt="Install" width="300">
+    <a href="images/Install.jpg"><img src="images/Install.jpg" alt="Install" width="300"></a>
 1. インストールが完了すると自動的にDiSpeakが起動します。  
-    <img src="images/StartUp.jpg" alt="StartUp" width="300">
+    <a href="images/StartUp.jpg"><img src="images/StartUp.jpg" alt="StartUp" width="300"></a>
 1. デスクトップにはDiSpeakのショートカットが生成されます。  
-    <img src="images/Desktop.jpg" alt="Desktop" width="300">
+    <a href="images/Desktop.jpg"><img src="images/Desktop.jpg" alt="Desktop" width="300"></a>
 1. またスタートメニューにも「DiSpeak」へのショートカットが生成されます。  
-    <img src="images/StartMenu.jpg" alt="StartMenu" width="300">
+    <a href="images/StartMenu.jpg"><img src="images/StartMenu.jpg" alt="StartMenu" width="300"></a>
