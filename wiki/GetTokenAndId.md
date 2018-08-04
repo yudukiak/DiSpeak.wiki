@@ -1,5 +1,5 @@
 ## はじめに
-Discordを「開発者モード」にしておく必要があります。
+Discordを「開発者モード」にしておく必要があります。アプリ、Webどちらも同じ操作で有効できます。
 
 1. Discordの左下にある歯車マークから「ユーザー設定」を開きます。  
     <a href="images/UserSetting.jpg"><img src="images/UserSetting.jpg" alt="UserSetting" width="300"></a>
@@ -16,8 +16,7 @@ Discordを「開発者モード」にしておく必要があります。
 1. Developer Toolsが起動しますので`Ctrl + Rキー`で一度画面更新を行う。
 1. 画面更新が完了したら、Developer Toolsの「Application」タブを選択。
 1. 「 Storage > Local Storage > https://discordapp.com 」を選択。
-1. どこかに「token」があるので、これを使用します。  
-  **※tokenの最初と最後にある「"」は必要ありません。**  
+1. 「token」があるので、これをコピーして使用します。  
     <a href="images/Token.jpg"><img src="images/Token.jpg" alt="Token" width="300"></a>
 
 ### Web版（Chrome）
@@ -25,8 +24,7 @@ Discordを「開発者モード」にしておく必要があります。
 1. Developer Toolsが起動しますので`Ctrl + Rキー`で一度画面更新を行う。
 1. 画面更新が完了したら、Developer Toolsの「Application」タブを選択。
 1. 「 Storage > Local Storage > https://discordapp.com 」を選択。
-1. どこかに「token」があるので、これを使用します。  
-  **※tokenの最初と最後にある「"」は必要ありません。**  
+1. 「token」があるので、これをコピーして使用します。  
     <a href="images/TokenWebChrome.jpg"><img src="images/TokenWebChrome.jpg" alt="TokenWebChrome" width="300"></a>
 
 ### Web版（Firefox）
@@ -34,8 +32,7 @@ Discordを「開発者モード」にしておく必要があります。
 1. ツールボックスが起動しますので`Ctrl + Rキー`で一度画面更新を行う。
 1. 画面更新が完了したら、ツールボックスの「ストレージ」タブを選択。
 1. 「 ローカルストレージ > https://discordapp.com 」を選択。
-1. どこかに「token」があるので、これを使用します。  
-  **※tokenの最初と最後にある「"」は必要ありません。**  
+1. 「token」があるので、これをコピーして使用します。  
     <a href="images/TokenWebFirefox.jpg"><img src="images/TokenWebFirefox.jpg" alt="TokenWebFirefox" width="300"></a>
 
 ## ユーザーID
