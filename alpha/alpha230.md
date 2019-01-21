@@ -61,7 +61,8 @@ DiSpeak 2.3.0-Alpha1
 主に以下の場面で利用が可能かと思います。
 - 棒読みちゃんにデフォルトで登録されている「タグ辞書」を利用するとき  
   詳細については`\BouyomiChan\SampleSrc\SampleSrc.txt`の「・タグ機能の利用法」をご確認下さい。  
-- 棒読みちゃんからボイスロイドに受け渡せる「[Voiceroid Talk Plus](https://ch.nicovideo.jp/Wangdora/blomaga/ar126461)」を利用するとき
+- 棒読みちゃんからボイスロイドに受け渡せる「[Voiceroid Talk Plus](https://ch.nicovideo.jp/Wangdora/blomaga/ar126461)」のコマンドを利用するとき  
+  棒読みちゃんの配信者向け機能（ニコニコテレビちゃんアイコン）をONにしているとVoiceroid Talk Plusのコマンドがうまく動かないことがあります。
 
 ## ホワイトリスト機能 [#18](https://github.com/micelle/dc_DiSpeak/issues/18)
 ### 設定方法
