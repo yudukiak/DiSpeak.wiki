@@ -50,7 +50,7 @@ DiSpeak 2.3.0-Alpha1
 　　[15-??] ??bit 文字列データ
 ```
 
-## サーバー毎に読み上げの設定を変えられる機能を追加 [#16](https://github.com/micelle/dc_DiSpeak/issues/16)
+## サーバー毎に読み上げの設定を変えられる機能を追加 #16
 ### 設定方法
 `設定 > サーバー > 各サーバー内`の`コマンド`にて、設定することが可能です。
 
@@ -64,7 +64,7 @@ DiSpeak 2.3.0-Alpha1
 - 棒読みちゃんからボイスロイドに受け渡せる「[Voiceroid Talk Plus](https://ch.nicovideo.jp/Wangdora/blomaga/ar126461)」のコマンドを利用するとき  
   棒読みちゃんの配信者向け機能（ニコニコテレビちゃんアイコン）をONにしているとVoiceroid Talk Plusのコマンドがうまく動かないことがあります。
 
-## ホワイトリスト機能 [#18](https://github.com/micelle/dc_DiSpeak/issues/18)
+## ホワイトリスト機能 #18
 ### 設定方法
 `設定 > DiSpeak > ホワイトリストを利用する？`と`設定 > ホワイトリスト`にて、設定することが可能です。
 
@@ -97,3 +97,5 @@ UI右上にお知らせアイコン（ベルのアイコン）を追加しまし
 - ウィンドウ上部で、ウィンドウサイズを調整できない現象を修正しました。
 - `Cannot read property 'dispeak' of null`や`Cannot read property 'discord' of null`の不具合をたぶん修正できました。  
   `read ECONNRESET`と`connect ETIMEDOUT`については引き続き調査します。
+- DiSpeakが多重起動する不具合を修正しました。 #19
+- DMの読み上げをOFFにしても、自分のチャットが読まれてしまう不具合を修正しました。 #20
