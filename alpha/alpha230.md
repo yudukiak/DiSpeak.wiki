@@ -50,7 +50,7 @@ DiSpeak 2.3.0-Alpha1
 　　[15-??] ??bit 文字列データ
 ```
 
-## サーバー毎に読み上げの設定を変えられる機能を追加 #16
+## サーバー毎に読み上げの設定を変えられる機能を追加 [#16](https://github.com/micelle/dc_DiSpeak/issues/16)
 ### 設定方法
 `設定 > サーバー > 各サーバー内`の`コマンド`にて、設定することが可能です。
 
@@ -59,12 +59,12 @@ DiSpeak 2.3.0-Alpha1
 `コマンド`に文字列を入力することで、先頭にコマンドを追加してから受け渡すようになります。
 
 主に以下の場面で利用が可能かと思います。
-- 棒読みちゃんにデフォルトで登録されている「タグ辞書」を利用するとき  
+- 棒読みちゃんにデフォルトで登録されている「タグ辞書」を利用するとき。  
   詳細については`\BouyomiChan\SampleSrc\SampleSrc.txt`の「・タグ機能の利用法」をご確認下さい。  
-- 棒読みちゃんからボイスロイドに受け渡せる「[Voiceroid Talk Plus](https://ch.nicovideo.jp/Wangdora/blomaga/ar126461)」のコマンドを利用するとき  
-  棒読みちゃんの配信者向け機能（ニコニコテレビちゃんアイコン）をONにしているとVoiceroid Talk Plusのコマンドがうまく動かないことがあります。
+- 棒読みちゃんからボイスロイドに受け渡せる「[Voiceroid Talk Plus](https://ch.nicovideo.jp/Wangdora/blomaga/ar126461)」のコマンドを利用するとき。  
+  棒読みちゃんの配信者向け機能（ニコニコテレビちゃんアイコン）をONにしていると、Voiceroid Talk Plusのコマンドがうまく動かないことがあります。
 
-## ホワイトリスト機能 #18
+## ホワイトリスト機能 [#18](https://github.com/micelle/dc_DiSpeak/issues/18)
 ### 設定方法
 `設定 > DiSpeak > ホワイトリストを利用する？`と`設定 > ホワイトリスト`にて、設定することが可能です。
 
@@ -92,10 +92,21 @@ UI右上にお知らせアイコン（ベルのアイコン）を追加しまし
 ## 自動アップデートの機能追加
 定期的にアップデートのチェックを行なうようにしました。1時間に1回程度。
 
+## エラーログの自動送信化
+`設定 > DiSpeak > エラーログを自動送信する？`をOffにすることで送らないようにできます。（開発的にはOnにして頂けた方が嬉しいのです）
+
+ちなみにエラーログはユーザー名を「***」に置換して匿名化しています。
+```
+ReferenceError: foo is not defined
+    at click (C:\Users\***\AppData\Local\DiSpeak\app-2.2.0\resources\app\index.js:392:85)
+    at MenuItem.click (C:\Users\***\AppData\Local\DiSpeak\app-2.2.0\resources\electron.asar\browser\api\menu-item.js:56:9)
+    at Function.executeCommand (C:\Users\***\AppData\Local\DiSpeak\app-2.2.0\resources\electron.asar\browser\api\menu.js:31:13)
+```
+
 ## 修正の類い（不具合とか）
 - ページが切り替わるとき、上部まで移動するようにしました。
 - ウィンドウ上部で、ウィンドウサイズを調整できない現象を修正しました。
 - `Cannot read property 'dispeak' of null`や`Cannot read property 'discord' of null`の不具合をたぶん修正できました。  
   `read ECONNRESET`と`connect ETIMEDOUT`については引き続き調査します。
-- DiSpeakが多重起動する不具合を修正しました。 #19
-- DMの読み上げをOFFにしても、自分のチャットが読まれてしまう不具合を修正しました。 #20
+- DiSpeakが多重起動する不具合を修正しました。 [#19](https://github.com/micelle/dc_DiSpeak/issues/19)
+- DMの読み上げをOFFにしても、自分のチャットが読まれてしまう不具合を修正しました。 [#20](https://github.com/micelle/dc_DiSpeak/issues/20)
