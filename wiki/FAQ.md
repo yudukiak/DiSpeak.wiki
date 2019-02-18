@@ -1,5 +1,14 @@
 質問等を載せていきます。（更新日：2019/02/18）
 
+## 棒読みちゃんが読み上げない
+- [ ] 棒読みちゃん単体で読み上げますか？
+- [ ] DiSpeak以外のソフトでは読み上げますか？
+- [ ] テンプレートやコマンド等の設定はあってますか？
+- [ ] IPとポートが間違えていませんか？
+- [ ] エラーは出ていませんか？
+
+この辺りをチェックしても読み上げない場合は「DiSpeak内のフォーム」もしくは「[Twitter](https://twitter.com/micelle9)」まで一報ご報告ください。
+
 ## 古いバージョンで起動する
 DiSpeakのショートカットが間違えているのかも…。  
 自動生成されるショートカットのリンク先は以下の通りです。
@@ -13,12 +22,12 @@ C:\Users\ユーザー名\AppData\Local\DiSpeak\DiSpeak.exe
 ### Error: read ECONNRESET [#13](https://github.com/micelle/dc_DiSpeak/issues/13)
 このエラーが出る原因としては、DiscordのAPIに接続できない場合に発生するっぽい？  
 参考：[discord.jsのIssues](https://github.com/discordjs/discord.js/issues?utf8=%E2%9C%93&q=ECONNRESET)  
-もし発生した場合は『DiSpeak・パソコン・ネットワークの再起動』を試すと良いかも…。
+もし発生した場合は『DiSpeak・パソコン・ネットワークの再起動・Tokenを再発行（Discordからログアウトして再ログイン？）』を試すと良いかも…。
 
 ### Error: connect ETIMEDOUT [#14](https://github.com/micelle/dc_DiSpeak/issues/14)
 このエラーが出る原因としては、棒読みちゃんにアクセスできていないのかも？  
 例えば『IPの設定を間違えている』とか『[プロキシやファイアーウォールで弾かれている](https://qiita.com/hiroqik/items/642de57372a3ab16b694)』とか『別のソフトと競合してる』とか。  
-もし発生した場合は『設定を再度変更し直す』か『棒読みちゃん・パソコンの再起動』を試すと良いかも…。
+もし発生した場合は『設定を再度変更し直す』か『棒読みちゃん・パソコンの再起動』か『競合してそうなソフトを終了』を試すと良いかも…。
 
 ### Error: Can not find Squirrel [#16](https://github.com/micelle/dc_DiSpeak/issues/16)
 自動更新周りのエラーっぽい？  
