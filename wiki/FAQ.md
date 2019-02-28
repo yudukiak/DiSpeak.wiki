@@ -1,13 +1,7 @@
-質問等を載せていきます。（更新日：2019/02/18）
+質問等を載せていきます。（更新日：2019/02/28）
 
-## 棒読みちゃんが読み上げない
-- [ ] 棒読みちゃん単体で読み上げますか？
-- [ ] DiSpeak以外のソフトでは読み上げますか？
-- [ ] テンプレートやコマンド等の設定はあってますか？
-- [ ] IPとポートが間違えていませんか？
-- [ ] エラーは出ていませんか？
-
-この辺りをチェックしても読み上げない場合は「DiSpeak内のフォーム」もしくは「[Twitter](https://twitter.com/micelle9)」まで一報ご報告ください。
+## DiSpeakについて不満がある
+[汝機能を欲さば、プルリクへの備えをせよ。](https://www.google.com/search?q=Github+Pull+Request)
 
 ## 古いバージョンで起動する
 DiSpeakのショートカットが間違えているのかも…。  
@@ -16,12 +10,39 @@ DiSpeakのショートカットが間違えているのかも…。
 C:\Users\ユーザー名\AppData\Local\DiSpeak\DiSpeak.exe
 ```
 
+## DiSpeakが起動しない
+- エラーは出ていませんか？
+- ショートカットのリンク先はあっていますか？
+- タスクマネージャーには存在しますか？
+- タスクトレイにありませんか？
+- 画面外にありませんか？
+- 再度インストールしても変わりませんか？
+
+***わたしはエスパーではありません！！***  
+どのように起動しないのか、情報を貰えないとお答えできません。  
+それでも起動しない場合、調べた情報を「DiSpeak内のフォーム」もしくは「[Twitter](https://twitter.com/micelle9)」にて一報ご報告ください。
+
+技術者が求めている情報は[技術的なお問い合わせに関するガイドライン - AWS サポート](https://aws.amazon.com/jp/premiumsupport/tech-support-guidelines/)を読めばわかります。
+
+## 棒読みちゃんが読み上げない
+- 棒読みちゃん単体で読み上げますか？
+- DiSpeak以外のソフトでは読み上げますか？
+- テンプレートやコマンド等の設定はあってますか？
+- IPとポートが間違えていませんか？
+- エラーは出ていませんか？
+- 再度ダウンロードしても変わりませんか？
+
+***わたしはエスパーではありません！！***  
+どのように読み上げないのか、情報を貰えないとお答えできません。  
+それでも読み上げない場合、調べた情報を「DiSpeak内のフォーム」もしくは「[Twitter](https://twitter.com/micelle9)」にて一報ご報告ください。
+
+技術者が求めている情報は[技術的なお問い合わせに関するガイドライン - AWS サポート](https://aws.amazon.com/jp/premiumsupport/tech-support-guidelines/)を読めばわかります。
+
 ## エラーについて
 正直、わたしにも分からないエラー達ですが… (ㆀ˘･з･˘)
 
 ### Error: read ECONNRESET [#13](https://github.com/micelle/dc_DiSpeak/issues/13)
-このエラーが出る原因としては、DiscordのAPIに接続できない場合に発生するっぽい？  
-参考：[discord.jsのIssues](https://github.com/discordjs/discord.js/issues?utf8=%E2%9C%93&q=ECONNRESET)  
+このエラーが出る原因としては、DiscordのAPIに接続できない場合に発生するっぽい？（[discord.jsのIssues](https://github.com/discordjs/discord.js/issues?utf8=%E2%9C%93&q=ECONNRESET)）  
 もし発生した場合は『DiSpeak・パソコン・ネットワークの再起動・Tokenを再発行（Discordからログアウトして再ログイン？）』を試すと良いかも…。
 
 ### Error: connect ETIMEDOUT [#14](https://github.com/micelle/dc_DiSpeak/issues/14)
@@ -36,3 +57,4 @@ C:\Users\ユーザー名\AppData\Local\DiSpeak\DiSpeak.exe
 ### Cannot read property 'id' of null [#17](https://github.com/micelle/dc_DiSpeak/issues/17)
 discord.jsにnullを渡してるのが原因っぽい。  
 もし起き続けるようであれば再設定する事をオススメします。
+
