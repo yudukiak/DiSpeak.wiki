@@ -37,7 +37,7 @@ C:\Users\ユーザー名\AppData\Local\DiSpeak\DiSpeak.exe
 - IPとポートが間違えていませんか？
 - エラーは出ていませんか？
 - 再度ダウンロードしても変わりませんか？
-- 別ソフトと干渉して棒読みちゃんが読み上げない現象 [#17](https://github.com/micelle/dc_DiSpeak/issues/17)を確認しましたか？
+- [別ソフトと干渉して棒読みちゃんが読み上げない現象 #17](https://github.com/micelle/dc_DiSpeak/issues/17)を確認しましたか？
 
 ***わたしはエスパーではありません！！***  
 どのように読み上げないのか、情報を貰えないとお答えできません。  
@@ -45,21 +45,21 @@ C:\Users\ユーザー名\AppData\Local\DiSpeak\DiSpeak.exe
 
 技術者が求めている情報は[技術的なお問い合わせに関するガイドライン - AWS サポート](https://aws.amazon.com/jp/premiumsupport/tech-support-guidelines/)を読めばわかります。
 
-## エラーについて
+## エラー等について
 正直、わたしにも分からないエラー達ですが… (ㆀ˘･з･˘)
 
 ### Error: read ECONNRESET [#13](https://github.com/micelle/dc_DiSpeak/issues/13)
-このエラーが出る原因としては、DiscordのAPIに接続できない場合に発生するっぽい？（[discord.jsのIssues](https://github.com/discordjs/discord.js/issues?utf8=%E2%9C%93&q=ECONNRESET)）  
+DiscordのAPIに接続できない場合に発生するっぽい？（[discord.jsのIssues](https://github.com/discordjs/discord.js/issues?utf8=%E2%9C%93&q=ECONNRESET)）  
 もし発生した場合は『DiSpeak・パソコン・ネットワークの再起動・Tokenを再発行（Discordからログアウトして再ログイン？）』を試すと良いかも…。
 
 ### Error: connect ETIMEDOUT [#14](https://github.com/micelle/dc_DiSpeak/issues/14)
-このエラーが出る原因としては、棒読みちゃんにアクセスできていないのかも？  
+棒読みちゃんにアクセスできていないのかも？  
 例えば『IPの設定を間違えている』とか『[プロキシやファイアーウォールで弾かれている](https://qiita.com/hiroqik/items/642de57372a3ab16b694)』とか『別のソフトと競合してる』とか。  
 もし発生した場合は『設定を再度変更し直す』か『棒読みちゃん・パソコンの再起動』か『競合してそうなソフトを終了』を試すと良いかも…。
 
 ### 別ソフトと干渉して棒読みちゃんが読み上げない現象 [#17](https://github.com/micelle/dc_DiSpeak/issues/17)
 Error: connect ETIMEDOUT #14 とほぼ同じ現象だと思います。  
-対策は#17のIssuseに記載していますので、チェックしてみてください。
+対策は#17のIssuesに記載していますので、チェックしてみてください。
 
 ### Error: Can not find Squirrel [#16](https://github.com/micelle/dc_DiSpeak/issues/16)
 自動更新周りのエラーっぽい？  
