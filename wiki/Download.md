@@ -1,4 +1,4 @@
-## 🔰はじめに🔰
+## <img src="images/1f530.png" alt="beginner" height="25"> はじめに <img src="images/1f530.png" alt="beginner" height="25">
 **IE・Chromeにてダウンロードすると警告が表示される** 場合があります。  
 また、 **インストーラー実行時にも警告が出る** ことがあります。
 

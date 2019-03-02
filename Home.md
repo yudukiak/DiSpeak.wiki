@@ -4,10 +4,10 @@ Welcome to the DiSpeak wiki!
 
 DiSpeak（でぃすぴーく）の使い方を記載しております。
 
-## ⚠ 注意 ⚠
+## <img src="images/26a0.png" alt="warning" height="25"> 注意 <img src="images/26a0.png" alt="warning" height="25">
 もし分からない箇所がありましたら[FAQについて](FAQ)を見てください！！！
 
-## <img src="images/1f1ef-1f1f5.png" alt="JP" height="25" style="vertical-align:text-bottom; height:25px;"> 日本語 <img src="images/1f1ef-1f1f5.png" alt="JP" height="25" style="vertical-align:text-bottom; height:25px;">
+## <img src="images/1f1ef-1f1f5.png" alt="JP" height="25"> 日本語 <img src="images/1f1ef-1f1f5.png" alt="JP" height="25">
 * [ダウンロードについて](Download)
 * [アップデートについて](Update)
 * [アンインストールについて](Uninstall)
@@ -18,5 +18,5 @@ DiSpeak（でぃすぴーく）の使い方を記載しております。
 * [Defender SmartScreenについて](Defender)
 * [FAQについて](FAQ)
 
-## <img src="images/1f1fa-1f1f8.png" alt="US" height="25" style="vertical-align:text-bottom; height:25px;"> English <img src="images/1f1ec-1f1e7.png" alt="UK" height="25" style="vertical-align:text-bottom; height:25px;">
+## <img src="images/1f1fa-1f1f8.png" alt="US" height="25"> English <img src="images/1f1ec-1f1e7.png" alt="UK" height="25">
 Not support.
