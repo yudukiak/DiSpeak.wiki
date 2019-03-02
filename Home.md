@@ -4,7 +4,8 @@ Welcome to the DiSpeak wiki!
 
 DiSpeak（でぃすぴーく）の使い方を記載しております。
 
-もし分からない箇所がありましたら[@micelle9](https://twitter.com/micelle9/)までご連絡ください。
+## ⚠注意⚠
+もし分からない箇所がありましたら[FAQについて](FAQ)を見てください！！！
 
 ## 日本語
 * [ダウンロードについて](Download)
