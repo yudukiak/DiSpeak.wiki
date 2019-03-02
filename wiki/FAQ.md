@@ -37,6 +37,7 @@ C:\Users\ユーザー名\AppData\Local\DiSpeak\DiSpeak.exe
 - IPとポートが間違えていませんか？
 - エラーは出ていませんか？
 - 再度ダウンロードしても変わりませんか？
+- 別ソフトと干渉して棒読みちゃんが読み上げない現象 [#17](https://github.com/micelle/dc_DiSpeak/issues/17)を確認しましたか？
 
 ***わたしはエスパーではありません！！***  
 どのように読み上げないのか、情報を貰えないとお答えできません。  
@@ -56,11 +57,15 @@ C:\Users\ユーザー名\AppData\Local\DiSpeak\DiSpeak.exe
 例えば『IPの設定を間違えている』とか『[プロキシやファイアーウォールで弾かれている](https://qiita.com/hiroqik/items/642de57372a3ab16b694)』とか『別のソフトと競合してる』とか。  
 もし発生した場合は『設定を再度変更し直す』か『棒読みちゃん・パソコンの再起動』か『競合してそうなソフトを終了』を試すと良いかも…。
 
+### 別ソフトと干渉して棒読みちゃんが読み上げない現象 [#17](https://github.com/micelle/dc_DiSpeak/issues/17)
+Error: connect ETIMEDOUT #14 とほぼ同じ現象だと思います。  
+対策は#17のIssuseに記載していますので、チェックしてみてください。
+
 ### Error: Can not find Squirrel [#16](https://github.com/micelle/dc_DiSpeak/issues/16)
 自動更新周りのエラーっぽい？  
 もし起き続けるようであれば再インストールをオススメします。
 
-### Cannot read property 'id' of null [#17](https://github.com/micelle/dc_DiSpeak/issues/17)
+### Cannot read property 'id' of null [#27](https://github.com/micelle/dc_DiSpeak/issues/27)
 discord.jsにnullを渡してるのが原因っぽい。  
 もし起き続けるようであれば再設定する事をオススメします。
 
