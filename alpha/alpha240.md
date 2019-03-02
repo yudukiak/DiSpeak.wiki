@@ -1,4 +1,4 @@
-DiSpeak 2.4.0-Alpha1
+DiSpeak 2.4.0-Alpha
 =====
 このバージョンはテスト段階です。
 
