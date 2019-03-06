@@ -5,7 +5,7 @@
 
 ## 設定がよくわからない
 本当にごめんなさい…  
-Wikiを更新するのが面倒くさくて、最近手を抜いています(∩´﹏`∩)
+Wikiを更新するのが面倒くさくて、最近手を抜いています(∩´﹏｀∩)
 
 もし文章とか考えて頂けるのであれば、「[Twitter](https://twitter.com/micelle9)」なんかに送り付けて貰えれば書き加えます！！
 
@@ -35,6 +35,9 @@ C:\Users\ユーザー名\AppData\Local\DiSpeak\DiSpeak.exe
 - DiSpeak以外のソフトでは読み上げますか？
 - テンプレートやコマンド等の設定はあってますか？
 - IPとポートが間違えていませんか？
+- ソケット通信は`True`になっていますか？  
+  基本設定(スパナアイコン)の`Socket通信`にある`01)Socket通信を使う`を`True`に設定していないと動きません。  
+    <a href="images/BouyomiSettingSocket.jpg"><img src="images/BouyomiSettingSocket.jpg" alt="BouyomiSettingSocket" width="300"></a>
 - エラーは出ていませんか？
 - 再度ダウンロードしても変わりませんか？
 - [別ソフトと干渉して棒読みちゃんが読み上げない現象 #17](https://github.com/micelle/dc_DiSpeak/issues/17)を確認しましたか？
