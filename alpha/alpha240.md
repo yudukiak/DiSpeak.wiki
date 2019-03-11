@@ -6,17 +6,33 @@ DiSpeak 2.4.0-Alpha
 もしエラーが起きた場合はDiSpeak内のフォーム、もしくは[Twitter](https://twitter.com/micelle9)などでご報告を頂けると助かります。
 
 ## 画像を「画像」と読み上げる機能 [#22](https://github.com/micelle/dc_DiSpeak/issues/22)
-`設定 > DiSpeak > 画像を読み上げる？`にて、設定することが可能です。
+`設定 > DiSpeak > ファイルを読み上げる？`にて、設定することが可能です。
 
-`画像を読み上げる？`をONにすることで、画像が流れてきた際に「設定した文章」をメッセージの最後に追加で読み上げます。
+`ファイルを読み上げる？`をONにすることで、ファイルが流れてきた際に「設定した文章」をメッセージの最後に追加して読み上げます。
 
 設定する文章には以下のタグを利用できます。
+- $filename$  
+  `$filename$の設定`で設定した「読み方」が入ります。
 - $filenum$  
   送信されたファイルの数が入ります（`1`や`2`など）。
-- $filename$  
+- $filelist$  
   送信されたファイル名がカンマ区切りで入ります（`yama.jpg, kawa.jpg, sora.gif`など）。
 
-また、本機能に合わせて`設定 > DiSpeak > ログに画像を表示させる？`の設定も追加されています（Offにしても画像読み上げ機能には影響しません）。
+また、本機能に合わせて以下の設定も追加されています（Offにしても読み上げ機能には影響しません）。
+- `設定 > DiSpeak > ログに画像を表示させる？`
+- `設定 > DiSpeak > ログに送信されたファイル一覧を表示させる？`
+
+### $filename$の設定 [#30](https://github.com/micelle/dc_DiSpeak/issues/30)
+ここでは「MIMEタイプ」に対しての「読み方」を設定することができます。
+
+読み方の追加は右上の「＋」をクリックすることで追加画面が表示されます。  
+MIMEタイプは後から修正できませんので注意して下さい（もし変更した場合は新たに追加するなど）。
+
+#### MIMEタイプの書き方
+単体であれば`application/pdf`と記載でき、もし複数ある場合は`image/png,apng`のようにカンマ区切りで記載できます。  
+または`application/.*(7z|cab|gzip|lzh|rar|tar|zip).*`のように正規表現で記載することも可能です。
+
+なお、MIMEタイプは[mime-db](https://cdn.jsdelivr.net/gh/jshttp/mime-db@master/db.json)に基づいています。
 
 ## メンションの読み上げ機能 [#23](https://github.com/micelle/dc_DiSpeak/issues/23)
 `設定 > DiSpeak > メンション設定`にて、設定することが可能です。
@@ -40,6 +56,39 @@ DiSpeak 2.4.0-Alpha
   スポイラーの画像も黒塗りで隠し、画像のファイル名を「設定した文章」に置換してから読み上げます。  
   ちなみに黒塗りをクリックすることで文章、画像を見ることができます（Discordと同じ感じ）。
 
+## ログの保存機能 [#31](https://github.com/micelle/dc_DiSpeak/issues/31)
+`タスクトレイのアイコンを右クリック > ログの保存`もしくは`Ctrl + Sキー`でログの保存が行えます。  
+なお保存される情報は「あくまで表示されているテキストのみ」になります。
+
+- ファイル名  
+  `DiSpeak_20190311T091254.json`（変更可能）
+- ファイルデータ  
+```
+[
+    {
+        "userid": "309300699525677056",
+        "contents": "2019/03/11 09:12 [サーバー - チャンネル] 名前 (ニックネーム)\nこれはテストです。"
+    },
+    {
+        "userid": "309300699525677056",
+        "contents": "2019/03/11 09:12 [info]\nDiscordのログインに成功しました"
+    }
+]
+```
+
+## バックグラウンドで起動する機能 [#33](https://github.com/micelle/dc_DiSpeak/issues/33)
+`タスクトレイのアイコンを右クリック > スタートアップの設定`をクリックすることで、設定することが可能です。  
+レジストリへ保存することで、パソコンを立ち上げる際に自動的に起動します。
+
+もし削除したい場合は再度`タスクトレイのアイコンを右クリック > スタートアップの設定`をクリックすることで削除できます。
+
+- レジストリの階層  
+  `HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run`
+- 値の名前  
+  `com.squirrel.DiSpeak.DiSpeak`
+- 値のデータ  
+  `C:\Users\***\AppData\Local\DiSpeak\Update.exe --processStart "DiSpeak.exe" --process-start-args "--hidden"`
+
 ## 修正の類い（不具合とか）
 - 通知の「閉じる」を見やすい位置に設置しました [#21](https://github.com/micelle/dc_DiSpeak/issues/21)  
   これで無駄にスクロールする必要性がありません。
@@ -48,3 +97,4 @@ DiSpeak 2.4.0-Alpha
 - ポートが65535より大きな数値に設定できてしまうのを修正しました。
 - エラー文章を調整しました。
 - CVE-2018-16492に対応しました。
+- Embedのみ、ピン止めのメッセージを読み上げないように修正しました。 [#29](https://github.com/micelle/dc_DiSpeak/issues/29)
