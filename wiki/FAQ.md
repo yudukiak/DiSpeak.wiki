@@ -2,8 +2,9 @@
 
 ## <img src="images/1f647-1f3fb-200d-2642-fe0f.png" alt="bowing" height="25"> はじめに <img src="images/1f647-1f3fb-200d-2640-fe0f.png" alt="bowing" height="25">
 ***わたしはエスパーではありません！！***  
-どのように読み上げないのか、情報を貰えないとお答えできません。  
-それでも読み上げない場合、調べた情報を「DiSpeak内のフォーム」もしくは「[Twitter](https://twitter.com/micelle9)」にて一報ご報告ください。
+どのように読み上げないのか・どのように起動しないのか・どういった現象が起きているか、の情報を貰えないとお答えできません。
+もし色々弄っても改善されない！という場合は、調べた情報を「DiSpeak内のフォーム」もしくは「[Twitter](https://twitter.com/micelle9)」にて一報ご報告ください。
+お手伝いできます。
 
 技術者が求めている情報は[技術的なお問い合わせに関するガイドライン - AWS サポート](https://aws.amazon.com/jp/premiumsupport/tech-support-guidelines/)を読めばわかります。
 
