@@ -1,4 +1,11 @@
-質問等を載せていきます。（更新日：2019/03/02）
+質問等を載せていきます。（更新日：2019/03/27）
+
+## <img src="images/1f647-1f3fb-200d-2642-fe0f.png" alt="bowing" height="25"> はじめに <img src="images/1f647-1f3fb-200d-2640-fe0f.png" alt="bowing" height="25">
+***わたしはエスパーではありません！！***  
+どのように読み上げないのか、情報を貰えないとお答えできません。  
+それでも読み上げない場合、調べた情報を「DiSpeak内のフォーム」もしくは「[Twitter](https://twitter.com/micelle9)」にて一報ご報告ください。
+
+技術者が求めている情報は[技術的なお問い合わせに関するガイドライン - AWS サポート](https://aws.amazon.com/jp/premiumsupport/tech-support-guidelines/)を読めばわかります。
 
 ## DiSpeakについて不満がある
 [汝機能を欲さば、プルリクへの備えをせよ。](https://www.google.com/search?q=Github+Pull+Request)
@@ -24,12 +31,6 @@ C:\Users\ユーザー名\AppData\Local\DiSpeak\DiSpeak.exe
 - 画面外にありませんか？
 - 再度インストールしても変わりませんか？
 
-***わたしはエスパーではありません！！***  
-どのように起動しないのか、情報を貰えないとお答えできません。  
-それでも起動しない場合、調べた情報を「DiSpeak内のフォーム」もしくは「[Twitter](https://twitter.com/micelle9)」にて一報ご報告ください。
-
-技術者が求めている情報は[技術的なお問い合わせに関するガイドライン - AWS サポート](https://aws.amazon.com/jp/premiumsupport/tech-support-guidelines/)を読めばわかります。
-
 ## 棒読みちゃんが読み上げない
 - 棒読みちゃん単体で読み上げますか？
 - DiSpeak以外のソフトでは読み上げますか？
@@ -42,11 +43,12 @@ C:\Users\ユーザー名\AppData\Local\DiSpeak\DiSpeak.exe
 - 再度ダウンロードしても変わりませんか？
 - [別ソフトと干渉して棒読みちゃんが読み上げない現象 #17](https://github.com/micelle/dc_DiSpeak/issues/17)を確認しましたか？
 
-***わたしはエスパーではありません！！***  
-どのように読み上げないのか、情報を貰えないとお答えできません。  
-それでも読み上げない場合、調べた情報を「DiSpeak内のフォーム」もしくは「[Twitter](https://twitter.com/micelle9)」にて一報ご報告ください。
+## [Voiceroid Talk Plus](https://ch.nicovideo.jp/Wangdora/blomaga/ar126461) が読み上げてくれない
+棒読みちゃんの配信者向け機能（ニコニコテレビちゃんアイコン）をONにしていると、Voiceroid Talk Plusのコマンドがうまく動かないことがあります。
+そのため、配信者向け機能をOFFにしてみてください。
 
-技術者が求めている情報は[技術的なお問い合わせに関するガイドライン - AWS サポート](https://aws.amazon.com/jp/premiumsupport/tech-support-guidelines/)を読めばわかります。
+配信者向け機能をONにした状態で利用した場合は、棒読みちゃんの`辞書登録＞タグ＞単純置換`にある`G)`や`T)`などを削除してみてください。  
+<a href="images/BouyomiSettingReplace.jpg"><img src="images/BouyomiSettingReplace.jpg" alt="BouyomiSettingReplace" height="300"></a>
 
 ## エラー等について
 正直、わたしにも分からないエラー達ですが… (ㆀ˘･з･˘)
