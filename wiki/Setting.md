@@ -34,7 +34,7 @@
 * スポイラー（ネタバレタグ）の設定  
   [スポイラーの読み上げ機能](alpha240#スポイラーの読み上げについて機能-24)を利用できるようになります。
 * 表示されるログの数  
-  「ログ」タブに表示されるエオグの数を指定できます。多すぎるとDiSpeakが重くなるので注意してください。
+  「ログ」タブに表示されるログの数を指定できます。多すぎるとDiSpeakが重くなるので注意してください。
 
 ## Discord
 <a href="images/SettingDiscord.jpg"><img src="images/SettingDiscord.jpg" alt="SettingDiscord" width="300"></a>
