@@ -27,6 +27,7 @@ DiSpeak（でぃすぴーく）の使い方を記載しております。
 * [テンプレートについて](07.Template)
 * [Defender SmartScreenについて](08.Defender)
 * [FAQについて](00.FAQ)
+* [その他（便利機能や仕様など）](99.MISC)
 
 ## <img src="images/1f1fa-1f1f8.png" alt="US" height="25"> English <img src="images/1f1ec-1f1e7.png" alt="UK" height="25">
 Not support.
